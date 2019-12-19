@@ -14,3 +14,24 @@ Perhaps more as we build. this tutorial will be broken down into smallish steps 
 1. Outside of the scope of this tutorial (and can be skipped if you use a different dev environment) Install Docksal & Postman on your machine
 2. Setup your dev environment and install laravel: `composer create-project --prefer-dist laravel/laravel apitutorial`
 
+
+?. Install Passport
+?. Configure Passport
+ -- Optionally -- api headers middleware ?
+?. Seed admin User
+?. Oauth + Secrets
+?. Setup in postman (optinally extra postman package to get initial api points)
+?. Install api-controller package.
+
+---- End Part 1
+
+--- start Part 2
+?. - setup Users Endpoint to map to users model
+?. - add Policy for security
+?. - Add Resource for response
+?. - Add Request for Validation
+?. - Add Scope for extra scope
+?. by this point should have a basic CRUD group.
+?. -- Custom Endpoint -- Me - for own profile
+
+--- end Part 2
