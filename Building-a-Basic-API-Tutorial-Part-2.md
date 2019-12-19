@@ -1,3 +1,10 @@
+# Setting up or first api endpoints
+
+In this section we are going to setup our first api endpoints - boilerplating them quickely, we will then later look at securing and adding additional methodology:
+
+1. install the api controller: `composer require phpsa/laravel-api-controller`
+
+
 
  -- Optionally -- api headers middleware ?
 5. Seed admin User
