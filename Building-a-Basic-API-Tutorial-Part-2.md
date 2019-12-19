@@ -78,5 +78,4 @@ Some notes:
   * you can add new points using standard route practices eg: `Route::get('users/fun/{id}', ...`
 2. Model Fillable / Hidden / Casts etc do affect your responses and insertables.
 
-NEXT: 
-[Securing your Api Enpoints](Building a Basic API Tutorial Part 3 Security)
+NEXT: [Securing your Api Enpoints](Building-a-Basic-API-Tutorial-Part-3-Security)
