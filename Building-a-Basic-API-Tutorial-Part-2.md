@@ -22,10 +22,50 @@ Route::group(['namespace' => 'Api',], function () {
 });
 ```
 * a new controller file at App\Http\Controllers\api\UserController.php
+5. add your routes to postman and test:
+   1. `GET {{API_DOMAIN}}/api/users` - will show a paginated list of all the users
+   2. `GET {{API_DOMAIN}}/api/users/1` - will show a single user
+   3. `POST {{API_DOMAIN}}/api/users` - with a json body of 
+```json
+{
+	"name" : "test 1", 
+	"email" : "test 2",
+	"password" : "test 3"
+}
 
+```
+Will respond with 201 status and
+```json
+{
+    "data": {
+        "id": 52,
+        "name": "test 1",
+        "email": "test 2",
+        "email_verified_at": null,
+        "created_at": "2019-12-19 22:47:58",
+        "updated_at": "2019-12-19 22:47:58"
+    }
+}
+```
+A second call will result in an 500 error - duplicate key violation.
+   4. `PUT {{API_DOMAIN}}/api/users/52` - with a json body of 
+```
+"email" : "test2@fixed.com",
+```
 
-
-
+will return 200 status and body
+```json
+{
+    "data": {
+        "id": 52,
+        "name": "test 1",
+        "email": "test2@fixed.com",
+        "email_verified_at": null,
+        "created_at": "2019-12-19 22:47:58",
+        "updated_at": "2019-12-19 22:50:43"
+    }
+}
+```
 
  -- Optionally -- api headers middleware ?
 5. Seed admin User
