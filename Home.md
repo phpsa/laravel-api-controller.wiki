@@ -4,4 +4,4 @@ Welcome to the laravel-api-controller wiki!
 ### [Features](features)
 ### [Usage](usage)
 ### [Extending](extending)
-### [Basic Api Tutorial](build-an-api)
+### [Basic Api Tutorial](Building-a-Basic-API-Tutorial)
