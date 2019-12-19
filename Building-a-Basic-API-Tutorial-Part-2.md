@@ -66,6 +66,19 @@ will return 200 status and body
     }
 }
 ```
+And Finally:
+   5. `DELETE {{API_DOMAIN}}/api/users/52` will delete the record. with a response code of 204
+
+As quick as that we have a basic api up and running, Not very secure and no validation etc... however, next we will be adding those steps in.
+
+Some notes:
+1. the api.php Routes entry:
+`Route::apiresource('users', 'UserController')->only(['index','store','destroy','show','update']);`
+  * you can remove endpoints from the only to lock down available entry points:
+  * you can add new points using standard route practices eg: `Route::get('users/fun/{id}', ...`
+2. Model Fillable / Hidden / Casts etc do affect your responses and insertables.
+
+[Next Securing your Api Enpoints](Building a Basic API Tutorial Part 3 - Securing)
 
  -- Optionally -- api headers middleware ?
 5. Seed admin User
