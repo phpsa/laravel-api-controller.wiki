@@ -27,7 +27,7 @@ Perhaps more as we build. this tutorial will be broken down into smallish steps 
     "grant_type": "password",
     "client_id": "client-id",
     "client_secret": "client-secret",
-    "username": "taylor@laravel.com",
+    "username": "user@domain.com",
     "password": "my-password",
     "scope": "*"
 }
