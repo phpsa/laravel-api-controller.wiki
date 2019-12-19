@@ -33,6 +33,40 @@ use Phpsa\LaravelApiController\Http\Resources\ApiResource;
 
 class UserCollection extends ApiResource
 ```
+Now for some of the magic.
+
+1) Lets standardize our response Case :
+currently getting a user responds with:
+```json
+{
+    "data": {
+        "id": 1,
+        "name": "cdadmin",
+        "email": "cdadmin@gmail.com",
+        "email_verified_at": null,
+        "created_at": null,
+        "updated_at": null
+    }
+}
+```
+Now in your request add the following header:
+`X-Accept-Case-Type: camel` (or camel-case) and your response should now:
+```json
+{
+    "data": {
+        "id": 1,
+        "name": "cdadmin",
+        "email": "cdadmin@gmail.com",
+        "emailVerifiedAt": null,
+        "createdAt": null,
+        "updatedAt": null
+    }
+}
+```
+Using snake / snake-case will make sure all are snake cased.
+
+
+
 
 
  -- Optionally -- api headers middleware ?
