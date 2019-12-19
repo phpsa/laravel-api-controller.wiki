@@ -44,25 +44,3 @@ once you trigger the call you should get a response looking like:"
 From this point you can add any additional packages you want to use for permissions / roles gates etc, the scope of which is a bit to much for this tutorial. I would suggest `https://docs.spatie.be/laravel-permission/v3/introduction/`
 
 [Continued in Part 2](Building-a-Basic-API-Tutorial-Part-2)
-
- -- Optionally -- api headers middleware ?
-5. Seed admin User
-6. Oauth + Secrets
-7. Setup in postman (optinally extra postman package to get initial api points)
-8. Install api-controller package.
-
----- End Part 1
-
---- start Part 2
-1. - setup Users Endpoint to map to users model
-2. - add Policy for security
-3. - Add Resource for response
-4. - Add Request for Validation
-5. - Add Scope for extra scope
-6. by this point should have a basic CRUD group.
-7. -- Custom Endpoint -- Me - for own profile
-
---- end Part 2
-
---- start part 3 (advanced extras)
-1. -- joins
