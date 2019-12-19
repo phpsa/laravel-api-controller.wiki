@@ -32,7 +32,15 @@ Perhaps more as we build. this tutorial will be broken down into smallish steps 
     "scope": "*"
 }
 ```
-
+once you trigger the call you should get a response looking like:"
+```json
+{
+    "token_type": "Bearer",
+    "expires_in": 31622400,
+    "access_token": "xxx",
+    "refresh_token": "xxx"
+}
+```
 
  -- Optionally -- api headers middleware ?
 5. Seed admin User
