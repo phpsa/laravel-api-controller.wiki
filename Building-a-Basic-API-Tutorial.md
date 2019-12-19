@@ -15,23 +15,26 @@ Perhaps more as we build. this tutorial will be broken down into smallish steps 
 2. Setup your dev environment and install laravel: `composer create-project --prefer-dist laravel/laravel apitutorial`
 
 
-?. Install Passport
-?. Configure Passport
+3. Install Passport
+4. Configure Passport
  -- Optionally -- api headers middleware ?
-?. Seed admin User
-?. Oauth + Secrets
-?. Setup in postman (optinally extra postman package to get initial api points)
-?. Install api-controller package.
+5. Seed admin User
+6. Oauth + Secrets
+7. Setup in postman (optinally extra postman package to get initial api points)
+8. Install api-controller package.
 
 ---- End Part 1
 
 --- start Part 2
-?. - setup Users Endpoint to map to users model
-?. - add Policy for security
-?. - Add Resource for response
-?. - Add Request for Validation
-?. - Add Scope for extra scope
-?. by this point should have a basic CRUD group.
-?. -- Custom Endpoint -- Me - for own profile
+1. - setup Users Endpoint to map to users model
+2. - add Policy for security
+3. - Add Resource for response
+4. - Add Request for Validation
+5. - Add Scope for extra scope
+6. by this point should have a basic CRUD group.
+7. -- Custom Endpoint -- Me - for own profile
 
 --- end Part 2
+
+--- start part 3 (advanced extras)
+1. -- joins
