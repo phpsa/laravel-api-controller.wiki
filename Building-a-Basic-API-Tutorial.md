@@ -13,10 +13,27 @@ Perhaps more as we build. this tutorial will be broken down into smallish steps 
 
 1. Outside of the scope of this tutorial (and can be skipped if you use a different dev environment) Install Docksal & Postman on your machine
 2. Setup your dev environment and install laravel: `composer create-project --prefer-dist laravel/laravel apitutorial`
-3. Install Laravel Postman: `composer require laravel/passport`
+3. Install Laravel Passport: `composer require laravel/passport` - 
+   1. follow the install instructions @ https://laravel.com/docs/6.x/passport#installation
+   2. setup password grant @ https://laravel.com/docs/6.x/passport#creating-a-password-grant-client
+4. Setup some user seeding,
+   1. run `php artisan make:seeder UserTableSeeder`
+   2. edit `database/seeds/DatabaseSeeder.php` and add to the run method `$this->call(UsersTableSeeder::class);`
+   3. run `composer dump-autoload` followed by `php artisan db:seed`
+5. Install Postman
+6. Setup our first api endpoint: to http://xxx/oauth/token as a post with a json body of
+```json
+{
+    "grant_type": "password",
+    "client_id": "client-id",
+    "client_secret": "client-secret",
+    "username": "taylor@laravel.com",
+    "password": "my-password",
+    "scope": "*"
+}
+```
 
-3. Install Passport
-4. Configure Passport
+
  -- Optionally -- api headers middleware ?
 5. Seed admin User
 6. Oauth + Secrets
