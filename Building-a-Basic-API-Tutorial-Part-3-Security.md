@@ -1,3 +1,24 @@
+Securing your api need not be a nightmare:
+
+1) Lets lock this down to your authenticated users only: edit the api.php routes file and alter
+```php
+Route::group(['namespace' => 'Api',]
+```
+to
+```
+Route::group([
+'namespace' => 'Api',
+'middleware' => ['auth:api'],
+]
+```
+Now try hit your list endpoint again -- you should see:
+```json
+{
+    "message": "Unauthenticated."
+}
+```
+if you get a bad error stating login endpoint not found, make sure to add
+`Accept: application/json` to your request headers.
 
  -- Optionally -- api headers middleware ?
 5. Seed admin User
