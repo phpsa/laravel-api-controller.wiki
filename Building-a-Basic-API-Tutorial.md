@@ -41,6 +41,9 @@ once you trigger the call you should get a response looking like:"
     "refresh_token": "xxx"
 }
 ```
+From this point you can add any additional packages you want to use for permissions / roles gates etc, the scope of which is a bit to much for this tutorial. I would suggest `https://docs.spatie.be/laravel-permission/v3/introduction/`
+
+[Continued in Part 2](Building-a-Basic-API-Tutorial-Part-2)
 
  -- Optionally -- api headers middleware ?
 5. Seed admin User
