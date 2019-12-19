@@ -13,7 +13,7 @@ Perhaps more as we build. this tutorial will be broken down into smallish steps 
 
 1. Outside of the scope of this tutorial (and can be skipped if you use a different dev environment) Install Docksal & Postman on your machine
 2. Setup your dev environment and install laravel: `composer create-project --prefer-dist laravel/laravel apitutorial`
-
+3. Install Laravel Postman: `composer require laravel/passport`
 
 3. Install Passport
 4. Configure Passport
