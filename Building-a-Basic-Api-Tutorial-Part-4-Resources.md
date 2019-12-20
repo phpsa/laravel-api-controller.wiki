@@ -35,7 +35,7 @@ class UserCollection extends ApiResource
 ```
 Now for some of the magic.
 
-1) Lets standardize our response Case :
+## 1) Lets standardize our response Case :
 currently getting a user responds with:
 ```json
 {
@@ -65,8 +65,63 @@ Now in your request add the following header:
 ```
 Using snake / snake-case will make sure all are snake cased.
 
+Requests to are automatically converted from camel to snake for your database so sending:
+```json
+{
+	"email" : "test2@fixed.com",
+	"emailVerifiedAt" : "2019-12-19 22:47:58"
+}
+```
+or
+```json
+{
+	"email" : "test2@fixed.com",
+	"email_verified_at" : "2019-12-19 22:47:58"
+}
+```
+will work.
 
+## 2. Lets limit our standard response fields:
+in the UserResource add:
+```php
+ protected static $defaultFields = [
+        'name','email','created_at'
+    ];
+```
+And your response is now:
+```json
+{
+    "data": {
+        "name": "cdadmin",
+        "email": "cdadmin@gmail.com",
+        "createdAt": null
+    }
+}
+```
+And your list response will be:
+```
+{
+    "data": [
+        {
+            "name": "cdadmin",
+            "email": "cdadmin@gmail.com",
+            "created_at": null
+        },
+        {
+            "name": "Dr. Elna Roob Sr.",
+            "email": "llewellyn.cruickshank@example.com",
+            "created_at": "2019-12-19 20:21:04"
+        },
+        {
+            "name": "Randy Harvey",
+            "email": "irving29@example.org",
+            "created_at": "2019-12-19 20:21:04"
+        },
+...
+```
+Now - you have another enpoint that say: needs the email validated at date, instead of creating a new endpoint, simply do the following: to your request:
 
+add `?addfields=email_verified_at`
 
 
  -- Optionally -- api headers middleware ?
