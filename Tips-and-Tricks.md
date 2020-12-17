@@ -2,21 +2,8 @@
 You may want to run a query that includes soft deletes, only has soft deletes etc:
 
 1. In your model add the following scopes (you can name then whatever you want)
-```php
- public function scopeWithTrashed($query, ?string $enabled)
-    {
-        $isTrue = $enabled === null ? true : filter_var($enabled, FILTER_VALIDATE_BOOLEAN);
+-- Edit: use the built in Scopes from the library
 
-        return $isTrue ? $query->withTrashed() : $query;
-    }
-
-    public function scopeOnlyTrashed($query, ?string $enabled)
-    {
-        $isTrue = $enabled === null ? true : filter_var($enabled, FILTER_VALIDATE_BOOLEAN);
-
-        return $isTrue ? $query->onlyTrashed() : $query;
-    }
-```
 In your resource file add the following:
 ```php
     protected static $allowedScopes = [
